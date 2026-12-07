@@ -24,7 +24,7 @@
                 "php": ">=8.3"
             }
         },
-        "latest": "7.0.19",
+        "latest": "7.0.20",
         "0.1.1": {
             "download_url": "versions/0.1.1.zip",
             "integrity": "53834ab2a404792d5c0a41c26544f30627e6e3601e74e3a8feba6a709d124532",
@@ -2144,6 +2144,15 @@
             "download_url": "versions/7.0.19.zip",
             "integrity": "9320a905704cea8b3a6d55ab0a26bee5b8d226e69415df5dff7c6dc3f9c844c8",
             "release_date": "2026-10-04",
+            "release_notes_url": "https://github.com/forge-kernel/kernel/blob/main/CHANGELOG.md",
+            "require": {
+                "php": ">=8.3"
+            }
+        },
+        "7.0.20": {
+            "download_url": "versions/7.0.20.zip",
+            "integrity": "28ddb362f1af9c76741211f3ac224e34c4ba1b40cb4985b2074918bda7cbfd23",
+            "release_date": "2026-12-07",
             "release_notes_url": "https://github.com/forge-kernel/kernel/blob/main/CHANGELOG.md",
             "require": {
                 "php": ">=8.3"
